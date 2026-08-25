@@ -1,4 +1,8 @@
+
+
 # PHP-Gamer
+
+Requires PHP 8.1 or later.
 
 Instructions for run this app:
 
